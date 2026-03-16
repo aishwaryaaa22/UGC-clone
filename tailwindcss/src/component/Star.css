@@ -1,0 +1,11 @@
+.maingrid{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.grid{
+     display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}

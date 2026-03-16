@@ -1,0 +1,14 @@
+[{
+    "id":1,
+    "name":"swift",
+    "price":60000,
+    "brand":"maruti",
+    "imgurl": "https://www.bing.com/images/search?view=detailV2&ccid=MD0NWhxm&id=E6DB5F59D36DFB7E33BCF68448D361726F69AA99&thid=OIP.MD0NWhxm57FLyWXGXVjDxgHaE8&mediaurl=https%3a%2f%2fhips.hearstapps.com%2fhmg-prod.s3.amazonaws.com%2fimages%2fbmw-m2-zandvoort-blue-046-6426fb231b11c.jpg&exph=2667&expw=4000&q=bmw&FORM=IRPRST&ck=1CF0581C282A55F74BFF61A1D1F827D4&selectedIndex=1&itb=0"
+},
+{
+    "id":2,
+    "name":"alto",
+    "price":40000,
+    "brand":"Ford"
+}
+]

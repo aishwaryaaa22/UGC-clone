@@ -1,0 +1,55 @@
+.navbar{
+  color:white;
+  font-family: "Times New Roman", Times, serif;
+  background-color: rgb(62, 44, 20);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.secondnavbar{
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 200px;
+}
+.secondimage{
+  margin-left: 450px;
+}
+.thirdimage{
+  margin-left: 40px;
+}
+.thirdnavbar{
+  color:rgb(255, 255, 255);
+  background-color: rgb(243, 96, 28);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  height: 50px;
+  align-items: center;
+}
+.about{
+  color: black;
+  
+}
+.alertnavbar{
+  color:  rgb(243, 96, 28);
+  padding: 20px;
+}
+
+
+.a{
+  color:rgb(243, 96, 28);
+ 
+  font-weight: 700;
+}
+.b{
+  color: black;
+  font-size: medium;
+  font-weight: 400;
+}
+.aboutnavbar{
+ 
+ margin-left: 80px;
+ font-size: xx-large;
+}
